@@ -1,0 +1,10 @@
+[solution]
+name = "KarnbirKhera"
+definition = "gdn_prefill_qk4_v8_d128_k_last"
+author = "KarnbirKhera"
+
+[build]
+language = "python"
+entry_point = "main.py::run"
+destination_passing_style = false
+dependencies = ["cutlass", "cuda-python"]
